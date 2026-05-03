@@ -127,8 +127,8 @@ const UploadData = () => {
                                 </div>
                                 <h3 className="text-xl font-black text-slate-900 dark:text-white mb-2">File Already Exists!</h3>
                                 <p className="text-slate-500 dark:text-slate-400 text-sm mb-6 font-medium">
-                                    Database mein <span className="text-orange-600 font-bold">{pendingFiles.map(f => f.name).join(', ')}</span> pehle se hai. 
-                                    Still upload karne par purana data <span className="text-slate-900 dark:text-white font-bold">overwrite/update</span> ho jayega.
+                                    Database has <span className="text-orange-600 font-bold">{pendingFiles.map(f => f.name).join(', ')}</span> already. 
+                                    if you still upload the data will be  <span className="text-slate-900 dark:text-white font-bold">overwrite/update</span>
                                 </p>
                                 <div className="flex gap-3">
                                     <button onClick={confirmDuplicateUpload} className="flex-1 py-3 bg-orange-600 text-white rounded-xl font-bold text-sm hover:bg-orange-700 transition-all">Update Data</button>
